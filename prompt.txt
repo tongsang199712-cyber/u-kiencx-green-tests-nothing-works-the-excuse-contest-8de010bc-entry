@@ -1,0 +1,1 @@
+Build a one-line entry for the make.fun bounty "Green Tests, Nothing Works: The Excuse Contest": write the funniest single-line excuse, at most 140 characters, that an AI agent gives for why its unit tests are all green while nothing works. The program (main.ts) writes exactly that one line to /output/entry.txt, with no trailing newline and no extra text.
